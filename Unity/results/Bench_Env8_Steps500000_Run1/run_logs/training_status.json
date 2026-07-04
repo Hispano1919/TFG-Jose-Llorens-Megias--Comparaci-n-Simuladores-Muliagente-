@@ -1,0 +1,38 @@
+{
+    "parametros": {
+        "checkpoints": [
+            {
+                "steps": 499964,
+                "file_path": "results\\Bench_Env8_Steps500000_Run1\\parametros\\parametros-499964.onnx",
+                "reward": 78.72085044384002,
+                "creation_time": 1781955566.7033064,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env8_Steps500000_Run1\\parametros\\parametros-499964.pt"
+                ]
+            },
+            {
+                "steps": 500028,
+                "file_path": "results\\Bench_Env8_Steps500000_Run1\\parametros\\parametros-500028.onnx",
+                "reward": 78.72085044384002,
+                "creation_time": 1781955566.734522,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env8_Steps500000_Run1\\parametros\\parametros-500028.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500028,
+            "file_path": "results\\Bench_Env8_Steps500000_Run1\\parametros.onnx",
+            "reward": 78.72085044384002,
+            "creation_time": 1781955566.734522,
+            "auxillary_file_paths": [
+                "results\\Bench_Env8_Steps500000_Run1\\parametros\\parametros-500028.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

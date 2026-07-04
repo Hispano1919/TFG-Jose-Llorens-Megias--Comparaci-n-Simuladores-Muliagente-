@@ -1,0 +1,65 @@
+{
+    "parametros": {
+        "checkpoints": [
+            {
+                "steps": 3499958,
+                "file_path": "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-3499958.onnx",
+                "reward": null,
+                "creation_time": 1781953406.6877723,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-3499958.pt"
+                ]
+            },
+            {
+                "steps": 3999946,
+                "file_path": "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-3999946.onnx",
+                "reward": null,
+                "creation_time": 1781953903.4785738,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-3999946.pt"
+                ]
+            },
+            {
+                "steps": 4499978,
+                "file_path": "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-4499978.onnx",
+                "reward": 3026.8760859631,
+                "creation_time": 1781954391.5702858,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-4499978.pt"
+                ]
+            },
+            {
+                "steps": 4999946,
+                "file_path": "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-4999946.onnx",
+                "reward": null,
+                "creation_time": 1781954751.3123813,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-4999946.pt"
+                ]
+            },
+            {
+                "steps": 5000010,
+                "file_path": "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-5000010.onnx",
+                "reward": null,
+                "creation_time": 1781954751.3400738,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-5000010.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 5000010,
+            "file_path": "results\\Bench_Env4_Steps5000000_Run5\\parametros.onnx",
+            "reward": null,
+            "creation_time": 1781954751.3400738,
+            "auxillary_file_paths": [
+                "results\\Bench_Env4_Steps5000000_Run5\\parametros\\parametros-5000010.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
