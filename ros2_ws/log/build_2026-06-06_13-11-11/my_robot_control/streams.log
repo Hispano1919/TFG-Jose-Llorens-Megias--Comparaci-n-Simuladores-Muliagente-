@@ -1,0 +1,17 @@
+[2.005s] Invoking command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/build --no-deps symlink_data
+[2.618s] running develop
+[3.035s] running egg_info
+[3.075s] writing my_robot_control.egg-info/PKG-INFO
+[3.075s] writing dependency_links to my_robot_control.egg-info/dependency_links.txt
+[3.075s] writing entry points to my_robot_control.egg-info/entry_points.txt
+[3.075s] writing requirements to my_robot_control.egg-info/requires.txt
+[3.076s] writing top-level names to my_robot_control.egg-info/top_level.txt
+[3.183s] reading manifest file 'my_robot_control.egg-info/SOURCES.txt'
+[3.185s] writing manifest file 'my_robot_control.egg-info/SOURCES.txt'
+[3.235s] running build_ext
+[3.236s] Creating /home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/python3.12/site-packages/my-robot-control.egg-link (link to .)
+[3.237s] Installing brain script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/my_robot_control
+[3.237s] 
+[3.238s] Installed /home/jose/tfg/tfg/ros2_ws/build/my_robot_control
+[3.238s] running symlink_data
+[3.308s] Invoked command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/build --no-deps symlink_data

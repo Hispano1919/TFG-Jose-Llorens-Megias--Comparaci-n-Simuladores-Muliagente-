@@ -1,0 +1,23 @@
+[1.516s] Invoking command in '/home/jose/tfg/tfg/ros2_ws/src/my_robot_control': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_control build --build-base /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/build install --record /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/install.log --single-version-externally-managed install_data
+[1.949s] running egg_info
+[1.984s] writing ../../build/my_robot_control/my_robot_control.egg-info/PKG-INFO
+[1.984s] writing dependency_links to ../../build/my_robot_control/my_robot_control.egg-info/dependency_links.txt
+[1.985s] writing entry points to ../../build/my_robot_control/my_robot_control.egg-info/entry_points.txt
+[1.985s] writing requirements to ../../build/my_robot_control/my_robot_control.egg-info/requires.txt
+[1.985s] writing top-level names to ../../build/my_robot_control/my_robot_control.egg-info/top_level.txt
+[2.053s] reading manifest file '../../build/my_robot_control/my_robot_control.egg-info/SOURCES.txt'
+[2.055s] writing manifest file '../../build/my_robot_control/my_robot_control.egg-info/SOURCES.txt'
+[2.055s] running build
+[2.055s] running build_py
+[2.055s] copying my_robot_control/brain_node.py -> /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/build/lib/my_robot_control
+[2.055s] copying my_robot_control/__init__.py -> /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/build/lib/my_robot_control
+[2.056s] running install
+[2.064s] running install_lib
+[2.098s] running install_data
+[2.098s] running install_egg_info
+[2.132s] removing '/home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/python3.12/site-packages/my_robot_control-0.0.0-py3.12.egg-info' (and everything under it)
+[2.132s] Copying ../../build/my_robot_control/my_robot_control.egg-info to /home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/python3.12/site-packages/my_robot_control-0.0.0-py3.12.egg-info
+[2.133s] running install_scripts
+[2.293s] Installing brain script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/my_robot_control
+[2.293s] writing list of installed files to '/home/jose/tfg/tfg/ros2_ws/build/my_robot_control/install.log'
+[2.328s] Invoked command in '/home/jose/tfg/tfg/ros2_ws/src/my_robot_control' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_control build --build-base /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/build install --record /home/jose/tfg/tfg/ros2_ws/build/my_robot_control/install.log --single-version-externally-managed install_data

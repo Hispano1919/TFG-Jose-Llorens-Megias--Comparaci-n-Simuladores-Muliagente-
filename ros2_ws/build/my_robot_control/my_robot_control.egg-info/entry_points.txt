@@ -1,0 +1,2 @@
+[console_scripts]
+brain = my_robot_control.brain_node:main

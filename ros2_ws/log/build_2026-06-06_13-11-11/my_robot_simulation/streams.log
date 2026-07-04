@@ -1,0 +1,87 @@
+[0.871s] Invoking command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control:/home/jose/ros2_ws/install/my_robot_simulation:/home/jose/ros2_ws/install/my_robot_rl:/home/jose/ros2_ws/install/my_robot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jose/tfg/tfg/ros2_ws/src/my_robot_simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation
+[0.976s] -- The C compiler identification is GNU 13.3.0
+[1.077s] -- The CXX compiler identification is GNU 13.3.0
+[1.105s] -- Detecting C compiler ABI info
+[1.265s] -- Detecting C compiler ABI info - done
+[1.287s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.287s] -- Detecting C compile features
+[1.289s] -- Detecting C compile features - done
+[1.308s] -- Detecting CXX compiler ABI info
+[1.496s] -- Detecting CXX compiler ABI info - done
+[1.518s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.518s] -- Detecting CXX compile features
+[1.522s] -- Detecting CXX compile features - done
+[1.529s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.817s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.952s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.052s] -- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)
+[2.067s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[2.165s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.198s] -- Found ros_gz_sim: 1.0.22 (/opt/ros/jazzy/share/ros_gz_sim/cmake)
+[2.277s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.314s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.355s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.388s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.569s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.576s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[2.656s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.169s] -- Found ros_gz_bridge: 1.0.22 (/opt/ros/jazzy/share/ros_gz_bridge/cmake)
+[3.221s] -- Looking for gz-msgs10 -- found version 10.3.2
+[3.232s] -- Searching for dependencies of gz-msgs10
+[3.449s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.21.12") 
+[3.455s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.455s] -- Searching for dependencies of gz-utils2
+[3.455s] -- Looking for gz-math7 -- found version 7.5.2
+[3.457s] -- Searching for dependencies of gz-math7
+[3.457s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.466s] -- Checking for module 'tinyxml2'
+[3.492s] --   Found tinyxml2, version 10.0.0
+[3.565s] -- Looking for gz-transport13 -- found version 13.5.0
+[3.566s] -- Searching for dependencies of gz-transport13
+[3.618s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[3.627s] -- Checking for module 'libzmq >= 4'
+[3.654s] --   Found libzmq, version 4.3.5
+[3.733s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[3.744s] -- Checking for module 'uuid'
+[3.774s] --   Found uuid, version 2.39.3
+[3.843s] -- Found UUID: TRUE  
+[3.843s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.843s] -- Searching for dependencies of gz-utils2
+[3.844s] -- Searching for <gz-utils2> component [cli]
+[3.850s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[3.851s] -- Searching for dependencies of gz-utils2-cli
+[3.851s] -- Looking for gz-msgs10 -- found version 10.3.2
+[4.271s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.487s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.487s] -- Configured 'flake8' exclude dirs and/or files: 
+[4.488s] -- Added test 'lint_cmake' to check CMake code style
+[4.491s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.494s] -- Added test 'xmllint' to check XML markup files
+[4.499s] -- Configuring done (3.6s)
+[4.513s] -- Generating done (0.0s)
+[4.518s] -- Build files have been written to: /home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation
+[4.540s] Invoked command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control:/home/jose/ros2_ws/install/my_robot_simulation:/home/jose/ros2_ws/install/my_robot_rl:/home/jose/ros2_ws/install/my_robot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jose/tfg/tfg/ros2_ws/src/my_robot_simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation
+[4.545s] Invoking command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control:/home/jose/ros2_ws/install/my_robot_simulation:/home/jose/ros2_ws/install/my_robot_rl:/home/jose/ros2_ws/install/my_robot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation -- -j8 -l8
+[4.612s] Invoked command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control:/home/jose/ros2_ws/install/my_robot_simulation:/home/jose/ros2_ws/install/my_robot_rl:/home/jose/ros2_ws/install/my_robot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation -- -j8 -l8
+[4.628s] Invoking command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control:/home/jose/ros2_ws/install/my_robot_simulation:/home/jose/ros2_ws/install/my_robot_rl:/home/jose/ros2_ws/install/my_robot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation
+[4.642s] -- Install configuration: ""
+[4.642s] -- Execute custom install script
+[4.644s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/urdf/my_robot.urdf.xacro
+[4.656s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/launch/spawn_robot.launch.py
+[4.670s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/worlds/arena.sdf
+[4.686s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/ament_index/resource_index/package_run_dependencies/my_robot_simulation
+[4.700s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/ament_index/resource_index/parent_prefix_path/my_robot_simulation
+[4.715s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/environment/ament_prefix_path.sh
+[4.731s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/environment/ament_prefix_path.dsv
+[4.744s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/environment/path.sh
+[4.761s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/environment/path.dsv
+[4.777s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/local_setup.bash
+[4.792s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/local_setup.sh
+[4.810s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/local_setup.zsh
+[4.829s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/local_setup.dsv
+[4.844s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/package.dsv
+[4.858s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/ament_index/resource_index/packages/my_robot_simulation
+[4.872s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/cmake/my_robot_simulationConfig.cmake
+[4.889s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/cmake/my_robot_simulationConfig-version.cmake
+[4.902s] -- Symlinking: /home/jose/tfg/tfg/ros2_ws/install/my_robot_simulation/share/my_robot_simulation/package.xml
+[4.921s] Invoked command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl:/home/jose/tfg/tfg/ros2_ws/install/my_robot_control:/home/jose/ros2_ws/install/my_robot_simulation:/home/jose/ros2_ws/install/my_robot_rl:/home/jose/ros2_ws/install/my_robot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation

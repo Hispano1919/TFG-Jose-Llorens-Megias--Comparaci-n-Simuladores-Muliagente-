@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing my_robot_rl.egg-info/PKG-INFO
+writing dependency_links to my_robot_rl.egg-info/dependency_links.txt
+writing entry points to my_robot_rl.egg-info/entry_points.txt
+writing requirements to my_robot_rl.egg-info/requires.txt
+writing top-level names to my_robot_rl.egg-info/top_level.txt
+reading manifest file 'my_robot_rl.egg-info/SOURCES.txt'
+writing manifest file 'my_robot_rl.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages/my-robot-rl.egg-link (link to .)
+Installing eval script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+Installing train script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+
+Installed /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl
+running symlink_data

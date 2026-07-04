@@ -1,0 +1,8 @@
+- OS: Linux-6.17.0-23-generic-x86_64-with-glibc2.39 # 23~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Apr 14 16:11:48 UTC 2
+- Python: 3.13.11
+- Stable-Baselines3: 2.7.1
+- PyTorch: 2.7.1+cu118
+- GPU Enabled: False
+- Numpy: 2.4.1
+- Cloudpickle: 3.1.2
+- Gymnasium: 1.2.3

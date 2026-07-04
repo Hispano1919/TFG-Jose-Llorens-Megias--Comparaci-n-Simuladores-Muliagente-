@@ -1,0 +1,5 @@
+https://pettingzoo.farama.org/index.html
+https://github.com/johnnycode8/marl_tag/blob/main/v0.1/marl_tag.py
+https://mujoco.readthedocs.io/en/stable/APIreference/APIfunctions.html#mj-forward
+https://neptune.ai/blog/installing-mujoco-to-work-with-openai-gym-environments
+https://www.youtube.com/watch?v=rEdJyoPLSME&list=PL58zEckBH8fCt_lYkmayZoR9XfDCW9hte&index=9

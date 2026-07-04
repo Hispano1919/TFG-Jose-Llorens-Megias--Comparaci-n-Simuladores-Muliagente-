@@ -1,0 +1,15 @@
+{
+  "Run_ID": "Bench_pybullet_Env16_Steps500000",
+  "Simulador": "pybullet",
+  "Entornos_Paralelos": 16,
+  "Pasos_Objetivo": 500000,
+  "train_time_sec": 364.6,
+  "steps_per_sec": 1371.4,
+  "v_left_mean": -0.7397,
+  "v_right_mean": -0.8196,
+  "asymmetry": 0.0799,
+  "v_lineal_mean": -0.078,
+  "v_lineal_std": 0.0259,
+  "reward_mean": 3421.117,
+  "episode_length": 5784.0
+}

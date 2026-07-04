@@ -1,0 +1,20 @@
+[1.167s] Invoking command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/build --no-deps symlink_data --force
+[1.539s] running develop
+[1.774s] running egg_info
+[1.800s] writing my_robot_rl.egg-info/PKG-INFO
+[1.800s] writing dependency_links to my_robot_rl.egg-info/dependency_links.txt
+[1.801s] writing entry points to my_robot_rl.egg-info/entry_points.txt
+[1.801s] writing requirements to my_robot_rl.egg-info/requires.txt
+[1.801s] writing top-level names to my_robot_rl.egg-info/top_level.txt
+[1.855s] reading manifest file 'my_robot_rl.egg-info/SOURCES.txt'
+[1.856s] writing manifest file 'my_robot_rl.egg-info/SOURCES.txt'
+[1.885s] running build_ext
+[1.885s] Creating /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages/my-robot-rl.egg-link (link to .)
+[1.886s] Installing eval script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+[1.886s] Installing train script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+[1.886s] 
+[1.887s] Installed /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl
+[1.887s] running symlink_data
+[1.887s] symbolically linking /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/resource/my_robot_rl -> /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/share/ament_index/resource_index/packages
+[1.887s] symbolically linking /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/package.xml -> /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/share/my_robot_rl
+[1.931s] Invoked command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/build --no-deps symlink_data --force

@@ -1,0 +1,1 @@
+/home/jose/tfg/tfg/ros2_ws/build/my_robot_simulation/ament_cmake_environment_hooks/local_setup.bash

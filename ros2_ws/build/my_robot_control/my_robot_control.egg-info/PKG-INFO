@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: my_robot_control
+Version: 0.0.0
+Maintainer: jose
+Maintainer-email: pepellorens.19@gmail.com
+Requires-Dist: setuptools
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist

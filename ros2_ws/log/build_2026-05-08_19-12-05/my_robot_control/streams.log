@@ -1,0 +1,18 @@
+[0.943s] Invoking command in '/home/jose/ros2_ws/src/my_robot_control': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/ros2_ws/build/my_robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/ros2_ws/install/my_robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_control build --build-base /home/jose/ros2_ws/build/my_robot_control/build install --record /home/jose/ros2_ws/build/my_robot_control/install.log --single-version-externally-managed install_data
+[1.263s] running egg_info
+[1.290s] writing ../../build/my_robot_control/my_robot_simulation.egg-info/PKG-INFO
+[1.290s] writing dependency_links to ../../build/my_robot_control/my_robot_simulation.egg-info/dependency_links.txt
+[1.290s] writing requirements to ../../build/my_robot_control/my_robot_simulation.egg-info/requires.txt
+[1.290s] writing top-level names to ../../build/my_robot_control/my_robot_simulation.egg-info/top_level.txt
+[1.340s] reading manifest file '../../build/my_robot_control/my_robot_simulation.egg-info/SOURCES.txt'
+[1.341s] writing manifest file '../../build/my_robot_control/my_robot_simulation.egg-info/SOURCES.txt'
+[1.341s] running build
+[1.341s] running build_py
+[1.342s] copying my_robot_control/brain_node.py -> /home/jose/ros2_ws/build/my_robot_control/build/lib/my_robot_control
+[1.342s] running install
+[1.348s] running install_lib
+[1.373s] copying /home/jose/ros2_ws/build/my_robot_control/build/lib/my_robot_control/brain_node.py -> /home/jose/ros2_ws/install/my_robot_control/lib/python3.12/site-packages/my_robot_control
+[1.373s] byte-compiling /home/jose/ros2_ws/install/my_robot_control/lib/python3.12/site-packages/my_robot_control/brain_node.py to brain_node.cpython-312.pyc
+[1.374s] running install_data
+[1.374s] error: can't copy 'resource/my_robot_simulation': doesn't exist or not a regular file
+[1.392s] Invoked command in '/home/jose/ros2_ws/src/my_robot_control' returned '1': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/ros2_ws/build/my_robot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/ros2_ws/install/my_robot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_control build --build-base /home/jose/ros2_ws/build/my_robot_control/build install --record /home/jose/ros2_ws/build/my_robot_control/install.log --single-version-externally-managed install_data

@@ -1,0 +1,22 @@
+{
+  "Run_ID": "Bench_pybullet_Env1_Steps200000",
+  "Simulador": "pybullet",
+  "Entornos_Paralelos": 1,
+  "Pasos_Objetivo": 200000,
+  "train_time_sec": 165.9,
+  "steps_per_sec": 1205.3,
+  "v_left_mean": -4.1166,
+  "v_right_mean": -3.2909,
+  "asymmetry": 0.8257,
+  "v_lineal_mean": -0.3704,
+  "v_lineal_std": 0.0031,
+  "reward_mean": 3388.9132,
+  "episode_length": 915.0,
+  "re_eval_v_left_mean": -4.1121,
+  "re_eval_v_right_mean": -3.2873,
+  "re_eval_asymmetry": 0.8248,
+  "re_eval_v_lineal_mean": -0.37,
+  "re_eval_v_lineal_std": 0.0126,
+  "re_eval_reward_mean": 3388.9132,
+  "re_eval_episode_length": 915.0
+}

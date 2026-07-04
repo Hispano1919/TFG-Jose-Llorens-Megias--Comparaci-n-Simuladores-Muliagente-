@@ -1,0 +1,15 @@
+{
+  "Run_ID": "Bench_mujoco_Env8_Steps500000_v5",
+  "Simulador": "mujoco",
+  "Entornos_Paralelos": 8,
+  "Pasos_Objetivo": 500000,
+  "train_time_sec": 120.4,
+  "steps_per_sec": 4153.2,
+  "v_left_mean": -2.2109,
+  "v_right_mean": -2.0688,
+  "asymmetry": 0.1421,
+  "v_lineal_mean": -0.214,
+  "v_lineal_std": 0.0094,
+  "reward_mean": 4348.6436,
+  "episode_length": 2019.0
+}

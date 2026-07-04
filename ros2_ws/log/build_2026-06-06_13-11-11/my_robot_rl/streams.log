@@ -1,0 +1,18 @@
+[1.960s] Invoking command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/build --no-deps symlink_data
+[2.573s] running develop
+[2.970s] running egg_info
+[3.012s] writing my_robot_rl.egg-info/PKG-INFO
+[3.013s] writing dependency_links to my_robot_rl.egg-info/dependency_links.txt
+[3.014s] writing entry points to my_robot_rl.egg-info/entry_points.txt
+[3.014s] writing requirements to my_robot_rl.egg-info/requires.txt
+[3.014s] writing top-level names to my_robot_rl.egg-info/top_level.txt
+[3.105s] reading manifest file 'my_robot_rl.egg-info/SOURCES.txt'
+[3.105s] writing manifest file 'my_robot_rl.egg-info/SOURCES.txt'
+[3.152s] running build_ext
+[3.153s] Creating /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages/my-robot-rl.egg-link (link to .)
+[3.154s] Installing eval script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+[3.154s] Installing train script to /home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+[3.155s] 
+[3.155s] Installed /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl
+[3.155s] running symlink_data
+[3.218s] Invoked command in '/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/tfg/tfg/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/tfg/tfg/ros2_ws/build/my_robot_rl/build --no-deps symlink_data

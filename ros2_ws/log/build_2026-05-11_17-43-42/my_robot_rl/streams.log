@@ -1,0 +1,29 @@
+[1.691s] Invoking command in '/home/jose/ros2_ws/src/my_robot_rl': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/ros2_ws/build/my_robot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_rl build --build-base /home/jose/ros2_ws/build/my_robot_rl/build install --record /home/jose/ros2_ws/build/my_robot_rl/install.log --single-version-externally-managed install_data
+[2.232s] running egg_info
+[2.273s] writing ../../build/my_robot_rl/my_robot_rl.egg-info/PKG-INFO
+[2.274s] writing dependency_links to ../../build/my_robot_rl/my_robot_rl.egg-info/dependency_links.txt
+[2.274s] writing entry points to ../../build/my_robot_rl/my_robot_rl.egg-info/entry_points.txt
+[2.274s] writing requirements to ../../build/my_robot_rl/my_robot_rl.egg-info/requires.txt
+[2.274s] writing top-level names to ../../build/my_robot_rl/my_robot_rl.egg-info/top_level.txt
+[2.357s] reading manifest file '../../build/my_robot_rl/my_robot_rl.egg-info/SOURCES.txt'
+[2.359s] writing manifest file '../../build/my_robot_rl/my_robot_rl.egg-info/SOURCES.txt'
+[2.359s] running build
+[2.359s] running build_py
+[2.359s] copying my_robot_rl/environment.py -> /home/jose/ros2_ws/build/my_robot_rl/build/lib/my_robot_rl
+[2.359s] copying my_robot_rl/__init__.py -> /home/jose/ros2_ws/build/my_robot_rl/build/lib/my_robot_rl
+[2.360s] copying my_robot_rl/train.py -> /home/jose/ros2_ws/build/my_robot_rl/build/lib/my_robot_rl
+[2.360s] running install
+[2.370s] running install_lib
+[2.413s] copying /home/jose/ros2_ws/build/my_robot_rl/build/lib/my_robot_rl/train.py -> /home/jose/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages/my_robot_rl
+[2.414s] byte-compiling /home/jose/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages/my_robot_rl/train.py to train.cpython-312.pyc
+[2.415s] running install_data
+[2.415s] copying resource/my_robot_rl -> /home/jose/ros2_ws/install/my_robot_rl/share/ament_index/resource_index/packages
+[2.415s] copying package.xml -> /home/jose/ros2_ws/install/my_robot_rl/share/my_robot_rl
+[2.416s] running install_egg_info
+[2.458s] removing '/home/jose/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages/my_robot_rl-0.0.0-py3.12.egg-info' (and everything under it)
+[2.458s] Copying ../../build/my_robot_rl/my_robot_rl.egg-info to /home/jose/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages/my_robot_rl-0.0.0-py3.12.egg-info
+[2.459s] running install_scripts
+[2.689s] Installing eval script to /home/jose/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+[2.689s] Installing train script to /home/jose/ros2_ws/install/my_robot_rl/lib/my_robot_rl
+[2.689s] writing list of installed files to '/home/jose/ros2_ws/build/my_robot_rl/install.log'
+[2.730s] Invoked command in '/home/jose/ros2_ws/src/my_robot_rl' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jose/ros2_ws/build/my_robot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/ros2_ws/install/my_robot_rl/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_rl build --build-base /home/jose/ros2_ws/build/my_robot_rl/build install --record /home/jose/ros2_ws/build/my_robot_rl/install.log --single-version-externally-managed install_data

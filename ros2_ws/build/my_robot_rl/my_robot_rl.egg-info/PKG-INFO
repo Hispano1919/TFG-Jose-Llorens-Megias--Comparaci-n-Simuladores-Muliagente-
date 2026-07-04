@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: my_robot_rl
+Version: 0.0.0
+Summary: MARL environment for ROS2 + Gazebo (port from PyBullet)
+Maintainer: jose
+Maintainer-email: pepellorens.19@gmail.com
+Requires-Dist: setuptools
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

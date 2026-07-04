@@ -1,0 +1,15 @@
+{
+  "Run_ID": "Bench_mujoco_Env16_Steps200000_v4",
+  "Simulador": "mujoco",
+  "Entornos_Paralelos": 16,
+  "Pasos_Objetivo": 200000,
+  "train_time_sec": 56.6,
+  "steps_per_sec": 3530.5,
+  "v_left_mean": -0.3706,
+  "v_right_mean": -0.393,
+  "asymmetry": 0.0224,
+  "v_lineal_mean": -0.0382,
+  "v_lineal_std": 0.0084,
+  "reward_mean": 3391.8023,
+  "episode_length": 10000.0
+}
