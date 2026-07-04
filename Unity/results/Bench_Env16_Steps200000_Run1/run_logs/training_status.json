@@ -1,0 +1,29 @@
+{
+    "parametros": {
+        "checkpoints": [
+            {
+                "steps": 200254,
+                "file_path": "results\\Bench_Env16_Steps200000_Run1\\parametros\\parametros-200254.onnx",
+                "reward": 22.55002236366272,
+                "creation_time": 1781968608.5007188,
+                "auxillary_file_paths": [
+                    "results\\Bench_Env16_Steps200000_Run1\\parametros\\parametros-200254.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 200254,
+            "file_path": "results\\Bench_Env16_Steps200000_Run1\\parametros.onnx",
+            "reward": 22.55002236366272,
+            "creation_time": 1781968608.5007188,
+            "auxillary_file_paths": [
+                "results\\Bench_Env16_Steps200000_Run1\\parametros\\parametros-200254.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

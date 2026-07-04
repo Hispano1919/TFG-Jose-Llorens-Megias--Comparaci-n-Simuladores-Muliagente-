@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1781954754",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\User\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn config_benchmark_temp.yaml --run-id=Bench_Env8_Steps100000_Run1 --env=servidor/MARL_TFG --num-envs=8 --no-graphics --force",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1781954759"
+    },
+    "total": 4.987663300009444,
+    "count": 1,
+    "self": 0.27289910009130836,
+    "children": {
+        "run_training.setup": {
+            "total": 0.40446729992982,
+            "count": 1,
+            "self": 0.40446729992982
+        },
+        "TrainerController.start_learning": {
+            "total": 4.310296899988316,
+            "count": 1,
+            "self": 0.0001496998593211174,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 4.3101288001053035,
+                    "count": 1,
+                    "self": 4.3101288001053035
+                },
+                "TrainerController._save_models": {
+                    "total": 1.8400023691356182e-05,
+                    "count": 1,
+                    "self": 1.8400023691356182e-05
+                }
+            }
+        }
+    }
+}

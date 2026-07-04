@@ -1,0 +1,392 @@
+{
+    "name": "root",
+    "gauges": {
+        "parametros.Policy.Entropy.mean": {
+            "value": 1.47347092628479,
+            "min": 1.4196494817733765,
+            "max": 1.4826987981796265,
+            "count": 100
+        },
+        "parametros.Policy.Entropy.sum": {
+            "value": 14946.8896484375,
+            "min": 13762.890625,
+            "max": 16161.2900390625,
+            "count": 100
+        },
+        "parametros.Comparativa.v_left_mean.mean": {
+            "value": -1.6536007100577215,
+            "min": -4.132814628611611,
+            "max": -0.43038986073496205,
+            "count": 100
+        },
+        "parametros.Comparativa.v_left_mean.sum": {
+            "value": -83868.97441341757,
+            "min": -235115.82422171457,
+            "max": -21105.888380581804,
+            "count": 100
+        },
+        "parametros.Comparativa.v_right_mean.mean": {
+            "value": -4.147198169517406,
+            "min": -4.374764560820977,
+            "max": -0.48993043940224545,
+            "count": 100
+        },
+        "parametros.Comparativa.v_right_mean.sum": {
+            "value": -210341.7439597533,
+            "min": -236958.73698713473,
+            "max": -24025.698817846715,
+            "count": 100
+        },
+        "parametros.Comparativa.asymmetry.mean": {
+            "value": -2.4935974585123466,
+            "min": -2.978733430590502,
+            "max": -0.032394318320665826,
+            "count": 100
+        },
+        "parametros.Comparativa.asymmetry.sum": {
+            "value": -126472.7694982877,
+            "min": -147143.47400430962,
+            "max": -1842.912769262679,
+            "count": 100
+        },
+        "parametros.Step.mean": {
+            "value": 999994.0,
+            "min": 9988.0,
+            "max": 999994.0,
+            "count": 100
+        },
+        "parametros.Step.sum": {
+            "value": 999994.0,
+            "min": 9988.0,
+            "max": 999994.0,
+            "count": 100
+        },
+        "parametros.Policy.ExtrinsicValueEstimate.mean": {
+            "value": 451.3121032714844,
+            "min": -71.10942077636719,
+            "max": 750.1465454101562,
+            "count": 100
+        },
+        "parametros.Policy.ExtrinsicValueEstimate.sum": {
+            "value": 72209.9375,
+            "min": -12230.8203125,
+            "max": 118523.15625,
+            "count": 100
+        },
+        "parametros.Environment.EpisodeLength.mean": {
+            "value": 1005.5,
+            "min": 48.333333333333336,
+            "max": 1999.0,
+            "count": 93
+        },
+        "parametros.Environment.EpisodeLength.sum": {
+            "value": 4022.0,
+            "min": 698.0,
+            "max": 35982.0,
+            "count": 93
+        },
+        "parametros.ComparativaEpisodio.v_lineal_mean.mean": {
+            "value": -0.322103351354599,
+            "min": -0.854752242565155,
+            "max": -0.035575464367866516,
+            "count": 93
+        },
+        "parametros.ComparativaEpisodio.v_lineal_mean.sum": {
+            "value": -0.644206702709198,
+            "min": -26.079953908920288,
+            "max": -0.035575464367866516,
+            "count": 93
+        },
+        "parametros.ComparativaEpisodio.v_lineal_std.mean": {
+            "value": 0.19622714817523956,
+            "min": 0.06605998426675797,
+            "max": 0.3178699016571045,
+            "count": 93
+        },
+        "parametros.ComparativaEpisodio.v_lineal_std.sum": {
+            "value": 0.3924542963504791,
+            "min": 0.06605998426675797,
+            "max": 4.728843815624714,
+            "count": 93
+        },
+        "parametros.ComparativaEpisodio.reward_mean.mean": {
+            "value": -6.474889785051346,
+            "min": -8.380101064840952,
+            "max": 4.449081540107727,
+            "count": 93
+        },
+        "parametros.ComparativaEpisodio.reward_mean.sum": {
+            "value": -12.949779570102692,
+            "min": -115.10671055316925,
+            "max": 9.050544559955597,
+            "count": 93
+        },
+        "parametros.Environment.CumulativeReward.mean": {
+            "value": 6358.660172730684,
+            "min": -241.6882835706075,
+            "max": 38650.345780581236,
+            "count": 93
+        },
+        "parametros.Environment.CumulativeReward.sum": {
+            "value": 25434.640690922737,
+            "min": -29002.5940284729,
+            "max": 235814.56167806685,
+            "count": 93
+        },
+        "parametros.Policy.ExtrinsicReward.mean": {
+            "value": 6358.660172730684,
+            "min": -241.6882835706075,
+            "max": 38650.345780581236,
+            "count": 93
+        },
+        "parametros.Policy.ExtrinsicReward.sum": {
+            "value": 25434.640690922737,
+            "min": -29002.5940284729,
+            "max": 235814.56167806685,
+            "count": 93
+        },
+        "parametros.Losses.PolicyLoss.mean": {
+            "value": 0.043124782728167096,
+            "min": 0.03819980121649375,
+            "max": 0.05584386525297305,
+            "count": 100
+        },
+        "parametros.Losses.PolicyLoss.sum": {
+            "value": 0.17249913091266839,
+            "min": 0.1184160821547266,
+            "max": 0.2233754610118922,
+            "count": 100
+        },
+        "parametros.Losses.ValueLoss.mean": {
+            "value": 29777.323079427082,
+            "min": 1833.862846883138,
+            "max": 36891.923527018225,
+            "count": 100
+        },
+        "parametros.Losses.ValueLoss.sum": {
+            "value": 119109.29231770833,
+            "min": 7335.451387532552,
+            "max": 147567.6941080729,
+            "count": 100
+        },
+        "parametros.Policy.LearningRate.mean": {
+            "value": 1.3626995457999972e-06,
+            "min": 1.3626995457999972e-06,
+            "max": 0.00029836380054540005,
+            "count": 100
+        },
+        "parametros.Policy.LearningRate.sum": {
+            "value": 5.450798183199989e-06,
+            "min": 5.450798183199989e-06,
+            "max": 0.0011823972058675996,
+            "count": 100
+        },
+        "parametros.Policy.Epsilon.mean": {
+            "value": 0.1004542,
+            "min": 0.1004542,
+            "max": 0.19945460000000004,
+            "count": 100
+        },
+        "parametros.Policy.Epsilon.sum": {
+            "value": 0.4018168,
+            "min": 0.3105156,
+            "max": 0.7941324,
+            "count": 100
+        },
+        "parametros.Policy.Beta.mean": {
+            "value": 3.266457999999996e-05,
+            "min": 3.266457999999996e-05,
+            "max": 0.00497278454,
+            "count": 100
+        },
+        "parametros.Policy.Beta.sum": {
+            "value": 0.00013065831999999983,
+            "min": 0.00013065831999999983,
+            "max": 0.019707206760000002,
+            "count": 100
+        },
+        "parametros.IsTraining.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 100
+        },
+        "parametros.IsTraining.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 100
+        }
+    },
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1781942004",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\User\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn config_benchmark_temp.yaml --run-id=Bench_Env4_Steps1000000_Run4 --env=servidor/MARL_TFG --num-envs=4 --no-graphics --force",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1781942406"
+    },
+    "total": 402.04498639993835,
+    "count": 1,
+    "self": 0.20060290000401437,
+    "children": {
+        "run_training.setup": {
+            "total": 0.17361900000832975,
+            "count": 1,
+            "self": 0.17361900000832975
+        },
+        "TrainerController.start_learning": {
+            "total": 401.670764499926,
+            "count": 1,
+            "self": 1.1592760956846178,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 3.529969400027767,
+                    "count": 1,
+                    "self": 3.529969400027767
+                },
+                "TrainerController.advance": {
+                    "total": 396.95340180420317,
+                    "count": 106352,
+                    "self": 1.1792799938702956,
+                    "children": {
+                        "env_step": {
+                            "total": 190.85652129352093,
+                            "count": 106352,
+                            "self": 80.61308505875058,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 109.42648020898923,
+                                    "count": 125793,
+                                    "self": 5.10593580105342,
+                                    "children": {
+                                        "TorchPolicy.evaluate": {
+                                            "total": 104.32054440793581,
+                                            "count": 125125,
+                                            "self": 104.32054440793581
+                                        }
+                                    }
+                                },
+                                "workers": {
+                                    "total": 0.8169560257811099,
+                                    "count": 106352,
+                                    "self": 0.0,
+                                    "children": {
+                                        "worker_root": {
+                                            "total": 1591.9126147057395,
+                                            "count": 125790,
+                                            "is_parallel": true,
+                                            "self": 1113.1890703997342,
+                                            "children": {
+                                                "steps_from_proto": {
+                                                    "total": 0.001155099947936833,
+                                                    "count": 4,
+                                                    "is_parallel": true,
+                                                    "self": 0.0004951998125761747,
+                                                    "children": {
+                                                        "_process_rank_one_or_two_observation": {
+                                                            "total": 0.0006599001353606582,
+                                                            "count": 16,
+                                                            "is_parallel": true,
+                                                            "self": 0.0006599001353606582
+                                                        }
+                                                    }
+                                                },
+                                                "UnityEnvironment.step": {
+                                                    "total": 478.7223892060574,
+                                                    "count": 125790,
+                                                    "is_parallel": true,
+                                                    "self": 88.04641040833667,
+                                                    "children": {
+                                                        "UnityEnvironment._generate_step_input": {
+                                                            "total": 10.861101895221509,
+                                                            "count": 125790,
+                                                            "is_parallel": true,
+                                                            "self": 10.861101895221509
+                                                        },
+                                                        "communicator.exchange": {
+                                                            "total": 354.58179319347255,
+                                                            "count": 125790,
+                                                            "is_parallel": true,
+                                                            "self": 354.58179319347255
+                                                        },
+                                                        "steps_from_proto": {
+                                                            "total": 25.233083709026687,
+                                                            "count": 125790,
+                                                            "is_parallel": true,
+                                                            "self": 11.542454654583707,
+                                                            "children": {
+                                                                "_process_rank_one_or_two_observation": {
+                                                                    "total": 13.69062905444298,
+                                                                    "count": 503160,
+                                                                    "is_parallel": true,
+                                                                    "self": 13.69062905444298
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "trainer_advance": {
+                            "total": 204.91760051681194,
+                            "count": 106352,
+                            "self": 1.6350836222991347,
+                            "children": {
+                                "process_trajectory": {
+                                    "total": 46.59852669457905,
+                                    "count": 106352,
+                                    "self": 46.52113689458929,
+                                    "children": {
+                                        "RLTrainer._checkpoint": {
+                                            "total": 0.07738979998975992,
+                                            "count": 2,
+                                            "self": 0.07738979998975992
+                                        }
+                                    }
+                                },
+                                "_update_policy": {
+                                    "total": 156.68399019993376,
+                                    "count": 378,
+                                    "self": 79.65533229941502,
+                                    "children": {
+                                        "TorchPPOOptimizer.update": {
+                                            "total": 77.02865790051874,
+                                            "count": 11355,
+                                            "self": 77.02865790051874
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 5.00003807246685e-07,
+                    "count": 1,
+                    "self": 5.00003807246685e-07
+                },
+                "TrainerController._save_models": {
+                    "total": 0.028116700006648898,
+                    "count": 1,
+                    "self": 0.0038100999081507325,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.024306600098498166,
+                            "count": 1,
+                            "self": 0.024306600098498166
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
