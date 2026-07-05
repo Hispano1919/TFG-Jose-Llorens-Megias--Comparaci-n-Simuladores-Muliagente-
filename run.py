@@ -18,6 +18,11 @@ import argparse
 import os
 import sys
 
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+ROS_SETUP = PROJECT_ROOT / "ros2_ws" / "install" / "setup.bash"
+
 # ── Limpiar paths de ROS2 para evitar conflicto de numpy con miniconda ────────
 _ros_paths = [p for p in sys.path if 'ros' in p.lower() or 'jazzy' in p.lower()]
 for _p in _ros_paths:
@@ -51,7 +56,7 @@ def load_env(simulator: str, render: bool = False):
             import subprocess, os, signal
             ros2_cmd = (
                 f"source /opt/ros/jazzy/setup.bash && "
-                f"source /home/jose/tfg/tfg/ros2_ws/install/setup.bash && "
+                f"source '{str(ROS_SETUP)}' && "
                 f"__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/10_nvidia.json "
                 f"python3 {' '.join(sys.argv)}"
             )
