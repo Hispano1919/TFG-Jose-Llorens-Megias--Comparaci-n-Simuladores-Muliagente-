@@ -106,7 +106,7 @@ def generar_graficos():
         "Entornos", "Pasos_Maximos", "reward_mean", "episode_length",
         "train_time", "steps_per_sec",
         "v_lineal_mean", "v_lineal_std", "v_left_mean", "v_right_mean", "asymmetry",
-        # columnas de dispersión
+        
         "reward_mean_se",    "reward_mean_std",    "reward_mean_cv",
         "steps_per_sec_se",  "steps_per_sec_std",
         "train_time_se",     "train_time_std",
@@ -165,7 +165,6 @@ def generar_graficos():
 
         print(f"🔄 Procesando {simulador.upper()}...")
 
-        # Pivot de tiempo (heatmap) — media y, si existe, desviación estándar
         matriz_tiempo = None
         matriz_tiempo_std = None
         anot_tiempo = True
@@ -298,7 +297,7 @@ def generar_graficos():
         plt.close()
         print("  ✅ 2_convergencia")
 
-        # ── 3. Heatmap de tiempo (media ± std si está disponible) ────────
+        # ── 3. Heatmap de tiempo  ────────
         if matriz_tiempo is not None:
             plt.figure(figsize=(9, 6))
             sns.heatmap(matriz_tiempo, annot=anot_tiempo, fmt=fmt_tiempo, cmap="YlOrRd",
@@ -353,7 +352,6 @@ def generar_graficos():
         print("  ✅ 5_roi_computacional")
 
         # ── 6. Trade-off Tiempo vs Calidad (scatter) ──────────────────────
-        # Aquí las barras Min-Max originales se sustituyen por elipses de SE
         fig, ax = plt.subplots(figsize=(10, 7))
         pasos_unicos = sorted(df_sim["Pasos_Maximos"].unique())
         colors_scatter = sns.color_palette("turbo", len(pasos_unicos))
