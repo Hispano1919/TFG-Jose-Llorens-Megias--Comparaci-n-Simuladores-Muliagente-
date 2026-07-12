@@ -118,8 +118,6 @@ def filtrar_outliers_iqr(valores):
     return limpios if limpios else valores
 
 
-# ── Métricas para las que se calcula dispersión ───────────────────────────────
-# Solo las que tienen sentido reportar en el TFG
 METRICAS_DISPERSION = {"train_time_sec", "steps_per_sec", "reward_mean", "episode_length"}
 
 CLAVES_NO_NUMERICAS = {"Run_ID", "Simulador", "Entornos_Paralelos", "Pasos_Objetivo"}
@@ -185,14 +183,13 @@ def consolidar_medias_unity():
             media = sum(valores_limpios) / len(valores_limpios)
             fila_media[k] = round(media, 4)
 
-            # ── NUEVO: columnas de dispersión para métricas seleccionadas ──
             if k in METRICAS_DISPERSION:
                 std = std_muestral(valores_limpios)
                 se  = error_estandar(valores_limpios)
                 cv  = (std / media * 100) if media != 0 else 0.0
                 fila_media[f"{k}_std"] = round(std, 4)
                 fila_media[f"{k}_se"]  = round(se,  4)
-                fila_media[f"{k}_cv"]  = round(cv,  2)   # coeficiente de variación %
+                fila_media[f"{k}_cv"]  = round(cv,  2)   
 
         fila_media["Run_ID"] = (
             f"{simulador}_Env{entornos}_Steps{pasos}_MEAN_{num_runs}runs"
@@ -208,8 +205,8 @@ def consolidar_medias_unity():
 
     resultados.sort(key=lambda x: (x["Simulador"], x["Entornos_Paralelos"], x["Pasos_Objetivo"]))
 
-    # Columnas: primero las originales, luego las nuevas de dispersión al final
-    columnas_base = list(ejecuciones[0].keys())  # orden original
+    
+    columnas_base = list(ejecuciones[0].keys()) 
     columnas_extra = ["n_runs_validas"]
     for m in METRICAS_DISPERSION:
         for sufijo in ["_std", "_se", "_cv"]:
@@ -242,7 +239,7 @@ def mostrar_resumen(ruta_csv):
             reader = csv.DictReader(f)
             filas  = list(reader)
 
-        # Cabecera ampliada con dispersión
+        
         print(f"\n{'Run_ID':<52} {'Envs':>4} {'Pasos':>10} "
               f"{'Steps/s':>9} {'±SE':>7} "
               f"{'Reward':>8} {'±SE':>7} "
